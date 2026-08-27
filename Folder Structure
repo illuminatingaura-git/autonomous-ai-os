@@ -1,0 +1,20 @@
+autonomous-ai-os/
+│
+├── core/
+│   ├── main_agent.py
+│   ├── sub_agent.py
+│   ├── escalation.py
+│   ├── memory.py
+│   ├── installer_agent.py
+│
+├── gui/
+│   ├── hub.py
+│   ├── avatar.py
+│
+├── config/
+│   ├── settings.json
+│   ├── .env.example
+│
+├── requirements.txt
+├── README.md
+└── run.py
